@@ -1,1 +1,1 @@
-https://github.com/jjqqkk/jjqqkk/releases/download/v2.6.7/JJQQKK-2.6.7.msi
+https://github.com/kallydev/clash_for_windows_pkg_zh-cn/releases/download/v0.9.2.zh-CN.1/Clash_for_Windows_0.9.2_zh-CN.7z
